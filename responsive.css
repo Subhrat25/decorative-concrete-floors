@@ -1,0 +1,253 @@
+
+/* =====================================================
+   Decorative Concrete Floors - responsive.css
+   Responsive overrides for all pages
+   ===================================================== */
+
+/* Large Desktop */
+@media (min-width:1400px){
+  .container,
+  .max-w-7xl{
+    max-width:1320px;
+  }
+
+  h1{font-size:4rem;}
+  h2{font-size:3rem;}
+}
+
+/* Laptop */
+@media (max-width:1200px){
+  .container,
+  .max-w-7xl{
+    width:94%;
+  }
+
+  .grid-4{
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+/* Tablet Landscape */
+@media (max-width:992px){
+
+  .hero{
+    min-height:70vh;
+  }
+
+  .hero h1{
+    font-size:3rem;
+    line-height:1.15;
+  }
+
+  .hero p{
+    font-size:1.05rem;
+  }
+
+  .lg\:grid-cols-4,
+  .lg\:grid-cols-3,
+  .lg\:grid-cols-2{
+    grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+  }
+
+  .lg\:col-span-3,
+  .lg\:col-span-2{
+    grid-column:span 2 / span 2 !important;
+  }
+
+  .gap-10{gap:2rem !important;}
+  .gap-12{gap:2.5rem !important;}
+
+  .section{
+    padding:70px 0;
+  }
+}
+
+/* Tablet Portrait */
+@media (max-width:768px){
+
+  header .hidden.md\:flex{
+    display:none !important;
+  }
+
+  h1{
+    font-size:2.5rem !important;
+  }
+
+  h2{
+    font-size:2rem !important;
+  }
+
+  h3{
+    font-size:1.4rem !important;
+  }
+
+  p{
+    font-size:.98rem;
+  }
+
+  .lg\:grid-cols-4,
+  .lg\:grid-cols-3,
+  .lg\:grid-cols-2,
+  .md\:grid-cols-3,
+  .md\:grid-cols-2{
+    grid-template-columns:1fr !important;
+  }
+
+  .flex-row{
+    flex-direction:column;
+  }
+
+  .hero{
+    min-height:60vh;
+    text-align:center;
+  }
+
+  .hero .btn-primary,
+  .hero .btn-outline{
+    display:block;
+    width:100%;
+    margin-bottom:1rem;
+  }
+
+  .service-card img,
+  .card img{
+    height:220px;
+    object-fit:cover;
+  }
+
+  .counter{
+    font-size:2.4rem;
+  }
+
+  footer .flex{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  iframe{
+    height:320px !important;
+  }
+}
+
+/* Mobile */
+@media (max-width:576px){
+
+  body{
+    overflow-x:hidden;
+  }
+
+  .container,
+  .max-w-7xl{
+    width:92%;
+  }
+
+  h1{
+    font-size:2rem !important;
+  }
+
+  h2{
+    font-size:1.75rem !important;
+  }
+
+  .py-24{
+    padding-top:4rem !important;
+    padding-bottom:4rem !important;
+  }
+
+  .py-20{
+    padding-top:3.5rem !important;
+    padding-bottom:3.5rem !important;
+  }
+
+  .p-10{
+    padding:1.5rem !important;
+  }
+
+  .p-8{
+    padding:1.25rem !important;
+  }
+
+  .gap-8{
+    gap:1.25rem !important;
+  }
+
+  .rounded-3xl{
+    border-radius:1rem !important;
+  }
+
+  .rounded-2xl{
+    border-radius:.9rem !important;
+  }
+
+  .btn-primary,
+  .btn-outline,
+  button,
+  input[type=submit]{
+    width:100%;
+  }
+
+  .contact-form input,
+  .contact-form textarea,
+  .contact-form select{
+    font-size:16px;
+  }
+
+  .counter{
+    font-size:2rem;
+  }
+
+  .service-card img,
+  .card img{
+    height:190px;
+  }
+
+  .text-5xl{
+    font-size:2rem !important;
+  }
+
+  .text-4xl{
+    font-size:1.75rem !important;
+  }
+
+  .text-3xl{
+    font-size:1.5rem !important;
+  }
+
+  .text-2xl{
+    font-size:1.25rem !important;
+  }
+}
+
+/* Small Phones */
+@media (max-width:380px){
+
+  h1{
+    font-size:1.75rem !important;
+  }
+
+  .hero{
+    min-height:55vh;
+  }
+
+  .service-card img,
+  .card img{
+    height:170px;
+  }
+
+  .counter{
+    font-size:1.8rem;
+  }
+
+  .p-10,
+  .p-8,
+  .p-6{
+    padding:1rem !important;
+  }
+}
+
+/* Landscape phones */
+@media (max-height:500px) and (orientation:landscape){
+  .hero{
+    min-height:100vh;
+  }
+}
